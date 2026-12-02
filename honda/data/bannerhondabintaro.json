@@ -3,19 +3,19 @@
     "desktop": [
       {
         "id": "brio-sales-desktop",
-        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/brio-sales-desktop_1793674527343.webp",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/brio-sales-desktop_1796197782520.webp",
         "link": "#",
         "alt": "Beli Mobil Honda bisa dapat Honda Brio"
       },
       {
         "id": "brio-service-desktop",
-        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/brio-service-desktop_1793674545824.webp",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/brio-service-desktop_1796197793293.webp",
         "link": "#",
         "alt": "Servis Mobil Honda bisa dapat Honda Brio"
       },
       {
         "id": "dapatkan-double-kupon-undian-honda-brio",
-        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/dapatkan-double-kupon-undian-honda-brio_1793674555071.webp",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/dapatkan-double-kupon-undian-honda-brio_1796197832363.webp",
         "link": "#",
         "alt": "Dapatkan Double Kupon Undian Honda Brio"
       },
@@ -29,19 +29,19 @@
     "mobile": [
       {
         "id": "brio-sales-mobile",
-        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/brio-sales-mobile_1793674578334.webp",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/brio-sales-mobile_1796197872962.webp",
         "link": "#",
         "alt": "Beli Mobil Honda bisa dapat Honda Brio"
       },
       {
         "id": "brio-service-mobile",
-        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/brio-service-mobile_1793674587698.webp",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/brio-service-mobile_1796197892947.webp",
         "link": "#",
         "alt": "Servis Mobil Honda bisa dapat Honda Brio"
       },
       {
         "id": "8rio-detil-mobile",
-        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/8rio-detil-mobile_1793674596194.webp",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/8rio-detil-mobile_1796197969399.webp",
         "link": "#",
         "alt": "Beli dan Servis Mobil Honda bisa dapat Honda Brio"
       },
@@ -59,13 +59,19 @@
       },
       {
         "id": "dapatkan-double-kupon-undian-honda-brio-mobile-1",
-        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/dapatkan-double-kupon-undian-honda-brio-mobile-1_1793674609004.webp",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/dapatkan-double-kupon-undian-honda-brio-mobile-1_1796198018225.webp",
         "link": "#",
         "alt": "Beli dan Servis Mobil Honda bisa dapat Honda Brio"
       },
       {
         "id": "dapatkan-double-kupon-undian-honda-brio-mobile-2",
-        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/dapatkan-double-kupon-undian-honda-brio-mobile-2_1793674615141.webp",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/dapatkan-double-kupon-undian-honda-brio-mobile-2_1796198027837.webp",
+        "link": "#",
+        "alt": "Beli dan Servis Mobil Honda bisa dapat Honda Brio"
+      },
+      {
+        "id": "dapatkan-double-kupon-undian-honda-brio-mobile-3",
+        "image": "https://ardiasgusty.github.io/honda/assets/images/banner/dapatkan-double-kupon-undian-honda-brio-mobile-3_1796198057952.webp",
         "link": "#",
         "alt": "Beli dan Servis Mobil Honda bisa dapat Honda Brio"
       }
